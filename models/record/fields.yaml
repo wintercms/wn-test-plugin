@@ -386,20 +386,13 @@ secondaryTabs:
             span: full
             commentAbove: Demonstration of a <a href="https://wintercms.com/docs/backend/forms/#widget-richeditor" target="_blank"><code>richeditor</code></a> FormWidget
             commentHtml: true
-        additional_data[formwidgets][richeditor_legacy_buttons]:
+        additional_data[formwidgets][richeditor_all_buttons]:
             tab: Editors
-            label: Rich Editor (all Froala buttons)
+            label: Rich Editor (every button)
             type: richeditor
             span: full
-            commentAbove: Every toolbar button the Froala-based rich editor supported, under its Froala name.
-            toolbarButtons: undo|redo||bold|italic|underline|strikeThrough|subscript|superscript|clearFormatting|selectAll||paragraphFormat|paragraphStyle|inlineStyle|inlineClass|fontFamily|fontSize|color|emoticons|-|align|alignLeft|alignCenter|alignRight|alignJustify||formatOL|formatUL|outdent|indent|quote|insertHR||insertLink|insertImage|insertVideo|insertAudio|insertFile|insertTable||html|fullscreen
-        additional_data[formwidgets][richeditor_jodit_buttons]:
-            tab: Editors
-            label: Rich Editor (Jodit-only buttons)
-            type: richeditor
-            span: full
-            commentAbove: Toolbar buttons the Froala-based rich editor did not have, under their Jodit names, plus specialCharacters and print.
-            toolbarButtons: cut|copy|paste|copyformat||find|lineHeight||specialCharacters|print|preview|spellcheck
+            commentAbove: Every toolbar button the rich editor supports. The first two rows use the button names of Froala, the editor Winter used before, and the third row the buttons only Jodit has.
+            toolbarButtons: undo|redo||bold|italic|underline|strikeThrough|subscript|superscript|clearFormatting|selectAll||paragraphFormat|paragraphStyle|inlineStyle|inlineClass|fontFamily|fontSize|color|emoticons|-|align|alignLeft|alignCenter|alignRight|alignJustify||formatOL|formatUL|outdent|indent|quote|insertHR||insertLink|insertImage|insertVideo|insertAudio|insertFile|insertTable||specialCharacters|print||html|fullscreen|-|cut|copy|paste|copyformat||find|lineHeight||preview|spellcheck
         additional_data[formwidgets][markdown]:
             tab: Editors
             label: Markdown Editor
