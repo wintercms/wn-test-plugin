@@ -381,11 +381,18 @@ secondaryTabs:
             span: full
         additional_data[formwidgets][richeditor]:
             tab: Editors
-            label: Rich Editor (Froala)
+            label: Rich Editor
             type: richeditor
             span: full
             commentAbove: Demonstration of a <a href="https://wintercms.com/docs/backend/forms/#widget-richeditor" target="_blank"><code>richeditor</code></a> FormWidget
             commentHtml: true
+        additional_data[formwidgets][richeditor_all_buttons]:
+            tab: Editors
+            label: Rich Editor (every button)
+            type: richeditor
+            span: full
+            commentAbove: Every toolbar button the rich editor supports. The first two rows use the button names of Froala, the editor Winter used before, and the third row the buttons only Jodit has.
+            toolbarButtons: undo|redo||bold|italic|underline|strikeThrough|subscript|superscript|clearFormatting|selectAll||paragraphFormat|paragraphStyle|inlineStyle|inlineClass|fontFamily|fontSize|color|emoticons|-|align|alignLeft|alignCenter|alignRight|alignJustify||formatOL|formatUL|outdent|indent|quote|insertHR||insertLink|insertImage|insertVideo|insertAudio|insertFile|insertTable||specialCharacters|print||html|fullscreen|-|cut|copy|paste|copyformat||find|lineHeight||preview|spellcheck
         additional_data[formwidgets][markdown]:
             tab: Editors
             label: Markdown Editor
